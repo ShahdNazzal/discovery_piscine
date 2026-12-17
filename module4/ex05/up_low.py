@@ -1,8 +1,12 @@
-#!/usr/bin/env python3
 
-try:
-    text = input()
-except EOFError:
-    raise SystemExit
+original_list = [2, 8, 9, 48, 8, 22, -12, 2]
+new_list = []
+for i in range(len(original_list)) :
+        new_list.append(original_list[i]+2)
 
-print(text.swapcase())
+print(new_list)
+
+
+
+
+

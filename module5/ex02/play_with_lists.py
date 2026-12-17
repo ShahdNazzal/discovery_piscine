@@ -1,0 +1,9 @@
+original_list = [2, 8, 9, 48, 8, 22, -12, 2]
+new_list = []
+
+for i in range(len(original_list)):
+    if original_list[i] > 5:
+        new_list.append(original_list[i] + 2)
+
+print(original_list)
+print(new_list)
