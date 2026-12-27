@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>*Four Jordanian Undergrads Turn Their Graduation Project into a 97%‑Accurate Driving‑Test AI*</p>
+        <br>
+        <p>**Intro:**</p>
+        <p>When four university friends swapped late‑night coding sessions for a makes‑and‑breaks garage, they didn’t just earn their diplomas—they built DriveSkills, an AI that can spot a perfect parallel park and flag a reckless lane change with 97.4 % mean‑average precision. In a pilot exam the system shoulders 65 % of the grading, leaving the final 35 % to a human examiner, a partnership that feels more like a mentorship than a hand‑off. By training exclusively on locally filmed test videos and steering clear of any government licensing data, the team has turned privacy concerns into a feature, proving that a university capstone can drive real‑world change—even if it’s not yet an official licensing tool.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
