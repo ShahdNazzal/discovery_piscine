@@ -33,9 +33,9 @@ import urllib.error
 # ============================================================
 
 GROQ_URL   = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 TEMPERATURE    = 0.4   # Low enough for consistent tone, enough for natural writing
-MAX_TOKENS     = 350   # Emails must be short: 5 to 8 lines
+MAX_TOKENS     = 1000
 
 SCRIPT_DIR              = os.path.dirname(os.path.abspath(__file__))
 HTML_OUTPUT_FILE        = os.path.join(SCRIPT_DIR, "index.html")
@@ -174,6 +174,7 @@ def call_ai(system_prompt: str, user_prompt: str) -> str:
         ],
         "temperature": TEMPERATURE,
         "max_tokens":  MAX_TOKENS,
+        "reasoning_effort": "low",
     }).encode("utf-8")
 
     req = urllib.request.Request(

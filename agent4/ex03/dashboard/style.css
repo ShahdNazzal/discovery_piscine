@@ -1,0 +1,183 @@
+:root {
+    --bg: #faf8f4;
+    --surface: #ffffff;
+    --text: #23212e;
+    --muted: #555266;
+    --indigo: #312e81;
+    --warm: #b4531f;
+    --warm-soft: #fdf1e8;
+    --border: #e7e3da;
+    --shadow: 0 6px 20px rgba(49, 46, 129, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.container {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.site-header {
+    background: var(--indigo);
+    color: #ffffff;
+    padding: 56px 0 48px;
+    border-bottom: 5px solid var(--warm);
+}
+
+.name {
+    color: #ffd7b5;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+    margin: 6px 0 12px;
+}
+
+.tagline {
+    max-width: 620px;
+    color: #e6e5f7;
+}
+
+section {
+    margin-top: 48px;
+}
+
+h2 {
+    color: var(--indigo);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: var(--indigo);
+    font-size: 1.08rem;
+    line-height: 1.35;
+    margin-bottom: 8px;
+}
+
+.skills-grid,
+.tools-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+}
+
+.card {
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 22px;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.card.own {
+    background: var(--warm-soft);
+    border: 2px solid var(--warm);
+}
+
+.badge,
+.tool-number {
+    display: inline-block;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 12px;
+    margin-bottom: 10px;
+}
+
+.badge {
+    background: var(--warm);
+    color: #ffffff;
+}
+
+.tool-number {
+    background: #ececfa;
+    color: var(--indigo);
+}
+
+code {
+    background: #ececfa;
+    color: var(--indigo);
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+}
+
+.command {
+    margin-top: 12px;
+}
+
+.output {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.output p {
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: start;
+}
+
+.output p + p {
+    margin-top: 10px;
+}
+
+.output .empty-state {
+    color: var(--muted);
+    background: var(--bg);
+    border: 1px dashed #c9c4b8;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.site-footer {
+    margin-top: 56px;
+    padding: 24px 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 720px) {
+    .skills-grid,
+    .tools-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    h1 {
+        font-size: 1.9rem;
+    }
+}
